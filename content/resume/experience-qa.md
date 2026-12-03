@@ -1,36 +1,34 @@
 ### **Leading technology implementation projects:**
 
-In my current position, I lead and mentor 8–12 developers across multiple projects while remaining directly involved in technical work. I help translate client and business requirements into implementation plans, set priorities, coordinate delivery, and guide architectural decisions. I also review work, help resolve technical blockers, and support developers as they take contribute to ongoing projects.
+In my current position, I lead and mentor 8–12 developers across multiple projects while remaining directly involved in technical work. I help translate client and business requirements into implementation plans, set priorities, coordinate delivery, and guide architectural decisions. I also review work, help resolve technical blockers, and support developers as they contribute to ongoing projects.
 
-***Every project referenced below, I SOLELY lead teams of developers from idea to production.***
+***For each project below, I have served as the sole technical lead, guiding a team of developers from the initial idea through production.***
 
 #### **OpenRM:**
 
-**This project had two main components, and I completely oversaw both.**
+**This project had two main components, and I oversaw both.**
 
-The first scope of features was an onsite suite of integrating physical security tooling like electronic locks, doors, gates, and cameras.
+The first component was an on-site suite that integrated physical security tools, including electronic locks, doors, gates, and cameras.
 
-The second was the integration of those into a completely top-to-bottom management platform for companies managing a lot of properties.
-
-#####
+The second integrated those capabilities into a comprehensive management platform for companies managing large property portfolios.
 
 ##### **Listings+:**
 
-An AI enhanced residential and property listing tool, grabbing public information about a property, and building a completely unique listing page, optimized for search engines. Adaptable for integration on client projects, or as a standalone toolkit.
+Listings+ is an AI-assisted residential property listing tool that gathers publicly available property information and generates unique listing pages optimized for search engines. It can be integrated into client projects or used as a standalone toolkit.
 
 ##### **EazyHQ:**
 
-Intended to be used for any ERP you have. A highly adaptable, plugin and addon based platform that is cross-platform distributable. Has immensely powerful features like
+EazyHQ is a highly adaptable enterprise resource planning (ERP) platform built around plugins and add-ons. It supports web, desktop, and mobile applications and includes the following capabilities:
 
-* Drag and Drop Actions Node UI to control APIs, internal actions, send external communication, whatever inside the platform
-* Custom "EAZYDB" Database Engine that combines NoSQL and SQL abilities
-* Plugin and Addons are implemented using standards we set, allowing the platform to expand indefinitely, and allows for easy custom development for cross-platform implementations for Online, Desktop, and mobile devices
+* A drag-and-drop workflow editor with a node-based interface for calling APIs, running internal actions, and sending external communications.
+* A custom "EAZYDB" database engine that combines SQL and NoSQL capabilities.
+* A standards-based plugin and add-on architecture that supports platform expansion and custom development across web, desktop, and mobile applications.
 
 #### **Other Achievements:**
 
-**BAAS:** I have continuously exceeded expectations and standards consistently, resulting in promotions and gained trust. I have gone from solely being an experienced development team member, to a trusted leader tasked with obtaining, understanding, and producing product contracts for the business. I am the de-facto decision maker and leader for all other developers.
+**BAAS:** I have consistently exceeded expectations, earning promotions, greater trust, and more responsibility. I have grown from an experienced development team member into a trusted leader responsible for securing product contracts, translating their requirements, and leading delivery. I serve as the primary technical decision-maker and leader for the development team.
 
-**USAA:** Voted into the role of "Vice President" of the "Quality Engineering Society", which focused on SRE and DevOps principles and standards. Held seminars and consulted with various teams in my "Platform Infrastructure" area of employment.
+**USAA:** I was elected Vice President of USAA's Quality Engineering Society, which focused on SRE and DevOps principles and standards. I led seminars and consulted with teams across the Platform Infrastructure organization.
 
 ### **Frontend:**
 
@@ -40,9 +38,9 @@ My React experience includes component lifecycles, rendering behavior, hooks, ef
 
 Beyond standard application interfaces, I have advanced experience with interactive functionality such as 3D rendering, audio processing and playback, animations, and UI performance optimization. Relevant technologies include Three.js, the Web Audio API, and browser rendering capabilities. I understand techniques such as memoization, lazy loading, code splitting, and reducing unnecessary renders to improve responsiveness and resource usage.
 
-I regularly create or receive design specific documents in platforms like Figma and Adobe XD. I then will work with my team to ensure that specific visual requirements are fulfilled.
+I regularly create or receive design specifications in Figma and Adobe XD, then work with my team to implement the visual requirements.
 
-I also work with HTML, CSS, Sass, UI Libraries (like ShadCN), and responsive layouts, with attention to accessibility, keyboard navigation, and consistent behavior across browsers and screen sizes. My frontend security knowledge includes CORS, cross-site scripting (XSS), cross-site request forgery (CSRF), HTTPS, HTTP authorization headers, JWTs, and secure cookie and session handling. I understand how these controls interact with backend authentication and authorization.
+I also work with HTML, CSS, Sass, UI libraries such as shadcn/ui, and responsive layouts, with attention to accessibility, keyboard navigation, and consistent behavior across browsers and screen sizes. My frontend security knowledge includes CORS, cross-site scripting (XSS), cross-site request forgery (CSRF), HTTPS, HTTP authorization headers, JWTs, and secure cookie and session handling. I understand how these controls interact with backend authentication and authorization.
 
 ### **Backend:**
 
@@ -50,7 +48,7 @@ I have extensive experience developing APIs and have contributed to and led seve
 
 My experience spans REST, GraphQL, WebSockets, and event-driven communication. I have worked with services that communicate with databases, external APIs, caches, and message brokers, including RabbitMQ and Kafka. I understand producing and consuming messages, handling failures and retries, and designing operations to avoid duplicate processing. I also consider service boundaries, API versioning, and compatibility when extending existing systems.
 
-***Security is a core part of my backend work***. I am knowledgeable about authentication and authorization, OAuth 2.0, single sign-on, JWT validation, role-based access control, least-privilege access, and secure session management. I also consider input validation, parameterized database queries, rate limiting, secret management, audit logging, and avoiding sensitive information in responses or logs. I approach API design with reliability, observability, and maintainability in mind alongside functionality.
+***Security is a core part of my backend work.*** I am knowledgeable about authentication and authorization, OAuth 2.0, single sign-on, JWT validation, role-based access control, least-privilege access, and secure session management. I also consider input validation, parameterized database queries, rate limiting, secret management, audit logging, and avoiding sensitive information in responses or logs. I approach API design with reliability, observability, and maintainability in mind alongside functionality.
 
 ### **SQL / NoSQL:**
 
@@ -75,5 +73,3 @@ I have experience with unit testing, integration testing, regression testing, en
 I use test coverage to identify gaps while also considering whether tests verify meaningful behavior, edge cases, and failure paths. I pay attention to authentication and authorization failures, invalid inputs, database interactions, and compatibility when changing existing functionality. For frontend work, I also consider accessibility, browser behavior, and responsive layouts.
 
 I am familiar with performance testing and using results to investigate latency, throughput, and resource usage. I also understand integrating automated tests into CI/CD pipelines, investigating failures, and maintaining regression coverage as applications evolve. At USAA, my role as Vice President of the Quality Engineering Society included helping advance testing practices and mentoring engineers in quality and reliability.
-
-####

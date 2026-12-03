@@ -34,11 +34,11 @@
 #v(58pt)
 #text(size: 14.5pt, weight: "bold", fill: ink)[Dear Hiring Team,]
 #v(19pt)
-#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); I am a software engineer with more than 10 years of experience building full-stack products and reliable platforms. I am seeking a role where I can combine hands-on development, team leadership, and project management to deliver measurable results.]
+#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); I am a software engineer with more than 10 years of experience building full-stack products and reliable platforms. I am seeking a role where I can combine hands-on development, team leadership, and project management to deliver successful products.]
 #v(19pt)
 #block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); In my current position, I lead and mentor a team of 8-12 developers across multiple projects. I set delivery priorities, coordinate work from client discovery through production, and report progress, risks, and operational performance to executive leaders.]
 #v(19pt)
-#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); My technical work spans web and mobile applications, APIs, cloud infrastructure, DevOps, reliability, and security. I work directly with clients and stakeholders to translate requirements into practical solutions and support those solutions after launch.]
+#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); My software development experience spans desktop, web, mobile, and gaming applications. I am well versed in enterprise APIs, cloud infrastructure, DevOps, reliability, and security. I work directly with clients, stakeholders, managers, and engineers to translate requirements into practical solutions and support those solutions after launch.]
 #v(19pt)
 #block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); I would welcome the opportunity to discuss how this experience could support your engineering team and customers. Thank you for your consideration.]
 #v(23pt)

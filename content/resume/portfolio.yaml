@@ -43,7 +43,7 @@ projects:
       featured: true
       order: 1
     content: |-
-      EazyHQ is a cross-platform workspace platform built around a Flutter client and Go API. It combines project operations, configurable dashboards, automation flows, content tools, data management, and installable add-ons in a single workspace-aware product.
+      EazyHQ is a cross-platform workspace application built around a Flutter client and Go API. It combines project operations, configurable dashboards, automation flows, content tools, data management, and installable add-ons in a single workspace-aware product.
 
       ## What I built
 

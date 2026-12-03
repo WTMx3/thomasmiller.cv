@@ -42,7 +42,7 @@
 #v(22pt)
 #text(size: 8.7pt, weight: "bold", fill: accent)[OVERVIEW]
 #v(7pt)
-#text(size: 10.2pt, fill: body)[EazyHQ is a cross-platform workspace platform built around a Flutter client and Go API. It combines project operations, configurable dashboards, automation flows, content tools, data management, and installable add-ons in a single workspace-aware product.]
+#text(size: 10.2pt, fill: body)[EazyHQ is a cross-platform workspace application built around a Flutter client and Go API. It combines project operations, configurable dashboards, automation flows, content tools, data management, and installable add-ons in a single workspace-aware product.]
 #v(20pt)
 #text(size: 8.7pt, weight: "bold", fill: accent)[WHAT I BUILT]
 #block(width: 100%, above: 6pt)[
