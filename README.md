@@ -3,7 +3,8 @@
 The interactive site and PDFs share content in [`content/resume/`](content/resume/).
 Edit `cover-letter.yaml` for the letter, `resume.yaml` for the profile, skills, experience,
 education, and accolade, and `portfolio.yaml` for projects. `all-in-one.yaml` includes the
-three source documents in order without copying their content. Each file's `document` block
+three source documents in order without copying their content. The additional Experience Q&A
+uses `experience-qa.yaml` for its settings and `experience-qa.md` for its content. Each file's `document` block
 controls its label, description, PDF filename, and order in the `/resume` selector. See
 [`resume/README.md`](resume/README.md) for the document configuration.
 
@@ -33,7 +34,7 @@ Open [http://localhost:3000](http://localhost:3000).
 pnpm build:fresh
 ```
 
-`pnpm build` regenerates all four PDFs from the YAML files before building the site.
+`pnpm build` regenerates all five PDFs from the YAML and Markdown files before building the site.
 `pnpm build:fresh` also clears the previous Next.js output. The document selector is at
 `/resume`; the scrollable web resume is at `/full-resume`.
 
@@ -42,3 +43,6 @@ pnpm resume:pdf
 ```
 
 Run this command to rebuild just the PDFs while editing.
+
+Run `pnpm resume:pdf:qa` to rebuild only the Experience Q&A PDF from
+`content/resume/experience-qa.md`. It appears alongside the other documents at `/resume`.

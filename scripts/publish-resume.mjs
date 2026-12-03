@@ -10,7 +10,7 @@ const publicDirectory = path.join(root, "public");
 fs.mkdirSync(outputDirectory, { recursive: true });
 fs.mkdirSync(publicDirectory, { recursive: true });
 
-for (const document of getResumeDocuments()) {
+for (const document of getResumeDocuments(process.argv.slice(2).filter((argument) => argument !== "--"))) {
   const source = path.join("resume", `${document.id}.typ`);
   const output = path.join("output", "pdf", document.file);
   const compile = spawnSync(

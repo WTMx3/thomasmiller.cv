@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { getResumeDocuments, resolveResumeDocument } from "../lib/resume-content.mjs";
+import { renderMarkdownToTypst } from "./markdown-document.mjs";
 
 const root = process.cwd();
 const resumeConfig = resolveResumeDocument("all-in-one").sections;
@@ -360,20 +361,47 @@ const portfolioPages = lines.slice(portfolioStart + 1);
 const outputDirectory = path.join(root, "resume");
 fs.mkdirSync(outputDirectory, { recursive: true });
 
+function markdownPages(config, title) {
+  const contentDirectory = path.join(root, "content", "resume");
+  if (typeof config.source !== "string" || !config.source.endsWith(".md")) {
+    throw new Error(`${title}: markdown.source must name a .md file in content/resume/`);
+  }
+  const sourcePath = path.resolve(contentDirectory, config.source);
+  const relativePath = path.relative(contentDirectory, sourcePath);
+  if (relativePath.startsWith("..") || path.isAbsolute(relativePath)) {
+    throw new Error(`${title}: markdown.source must stay within content/resume/`);
+  }
+  const markdown = fs.readFileSync(sourcePath, "utf8");
+  return [
+    '#set page(margin: (top: 0.62in, bottom: 0.6in, left: 0.67in, right: 0.67in), header: context { if counter(page).get().first() > 1 { text(size: 8pt, fill: muted)[' + typstText(profile.metadata.name) + ' | ' + typstText(title) + '] } })',
+    '#set text(size: 10.2pt)',
+    '#set par(leading: 4.6pt)',
+    '#set heading(numbering: none)',
+    '#show heading: set block(above: 16pt, below: 7pt, sticky: true)',
+    '#show heading.where(level: 1): set text(size: 15pt, weight: "bold", fill: accent)',
+    '#show heading.where(level: 2): set text(size: 11.5pt, weight: "bold", fill: ink)',
+    ...contactHeader(profile),
+    '#v(18pt)',
+    '#text(size: 25pt, weight: "bold", fill: ink)[' + typstText(title) + "]",
+    '#v(8pt)',
+    ...renderMarkdownToTypst(markdown, config),
+  ];
+}
+
 function documentSections(id) {
   const { document, sections } = resolveResumeDocument(id);
   if (document.includes?.length) return document.includes.flatMap(documentSections);
   const parts = [];
-  if (sections.coverLetter) parts.push("cover-letter");
-  if (sections.profile && sections.experience) parts.push("resume");
-  if (sections.projects) parts.push("portfolio");
+  if (sections.coverLetter) parts.push(coverPages);
+  if (sections.profile && sections.experience) parts.push(resumePages);
+  if (sections.projects) parts.push(portfolioPages);
+  if (sections.markdown) parts.push(markdownPages(sections.markdown, document.label));
   return parts;
 }
 
-for (const document of getResumeDocuments()) {
+for (const document of getResumeDocuments(process.argv.slice(2).filter((argument) => argument !== "--"))) {
   const parts = documentSections(document.id);
   if (!parts.length) throw new Error(`${document.id}: no supported PDF sections`);
-  const pagesBySection = { "cover-letter": coverPages, resume: resumePages, portfolio: portfolioPages };
 
   const documentLines = [
     ...preamble.map((line) =>
@@ -381,7 +409,7 @@ for (const document of getResumeDocuments()) {
         ? '  title: "' + typstText(`${profile.metadata.name} - ${document.label}`) + '",'
         : line,
     ),
-    ...parts.flatMap((part, index) => [...(index > 0 ? ["#pagebreak()"] : []), ...pagesBySection[part]]),
+    ...parts.flatMap((part, index) => [...(index > 0 ? ["#pagebreak()"] : []), ...part]),
   ];
   const outputPath = path.join(outputDirectory, `${document.id}.typ`);
   fs.writeFileSync(outputPath, documentLines.join("\n") + "\n", "utf8");

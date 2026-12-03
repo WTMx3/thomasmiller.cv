@@ -11,6 +11,7 @@
     "preview": "pnpm build && wrangler dev",
     "resume:source": "node scripts/build-resume.mjs",
     "resume:pdf": "pnpm resume:source && node scripts/publish-resume.mjs",
+    "resume:pdf:qa": "node scripts/build-resume.mjs experience-qa && node scripts/publish-resume.mjs experience-qa",
     "start": "next start",
     "lint": "eslint . --fix",
     "format": "prettier --write ."
@@ -39,6 +40,7 @@
     "eslint-config-next": "16.2.10",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-simple-import-sort": "^13.0.0",
+    "mdast-util-from-markdown": "2.0.2",
     "postcss": "^8.5.1",
     "prettier": "^3.9.4",
     "prettier-plugin-tailwindcss": "^0.8.0",

@@ -1,0 +1,11 @@
+document:
+  id: experience-qa
+  label: Experience Q&A
+  description: Leadership examples and technical experience in detail.
+  file: wtm3-experience-qa.pdf
+  order: 5
+
+markdown:
+  source: experience-qa.md
+  pageBreakBefore:
+    - "SQL / NoSQL:"
