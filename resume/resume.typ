@@ -1,7 +1,7 @@
 #set document(
   title: "Thomas Miller III - Resume",
   author: ("Thomas Miller III",),
-  description: "Platform-focused engineer with more than 10 years of experience building full-stack products and the systems that keep them reliable: cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, incident response, and technical leadership.",
+  description: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Lead and mentor developers, manage concurrent projects from discovery through production, and report delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response.",
 )
 #set page(
   paper: "us-letter",
@@ -25,7 +25,7 @@
 #grid(columns: (0.85fr, 1.55fr), column-gutter: 16pt, align: top,
   [#text(size: 17pt, weight: "bold", fill: ink)[Thomas Miller III]],
   [#align(right)[#text(size: 8.2pt, fill: body)[
-    #link("mailto:mail@thomasmiller.cv")[mail\@thomasmiller.cv]  |  #link("tel:+12143991411")[214-399-1411] \
+    #link("mailto:mail@thomasmiller.cv")[mail\@thomasmiller.cv]  |  #link("tel:+19727959884")[972-795-9884] \
     #link("https://thomasmiller.cv")[thomasmiller.cv]  |  #link("https://github.com/WTMx3")[github.com/WTMx3]  |  #link("https://www.linkedin.com/in/wtmx3")[linkedin.com/in/wtmx3]
   ]]],
 )
@@ -33,7 +33,7 @@
 #rect(width: 100%, height: 1.5pt, fill: accent)
 #v(18pt)
 #section("Summary")
-Platform-focused engineer with more than 10 years of experience building full-stack products and the systems that keep them reliable: cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, incident response, and technical leadership.
+Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Lead and mentor developers, manage concurrent projects from discovery through production, and report delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response.
 #section("Skills")
 #grid(columns: (1fr, 1fr), column-gutter: 26pt, row-gutter: 10pt,
   [#block(breakable: false)[
@@ -52,13 +52,13 @@ Platform-focused engineer with more than 10 years of experience building full-st
     #set par(leading: 2.4pt)
     #text(size: 8.8pt, weight: "bold", fill: ink)[API Development]
     #v(1pt)
-    #text(size: 8.25pt, fill: body)[Node.js, Express, Fiber, Gin, Django, Spring Boot, GraphQL, Headless CMS]
+    #text(size: 8.25pt, fill: body)[Node.js, Express, Fiber, Gin, Django, Spring Boot, GraphQL, WebSockets, Headless CMS]
   ]],
   [#block(breakable: false)[
     #set par(leading: 2.4pt)
     #text(size: 8.8pt, weight: "bold", fill: ink)[App Development]
     #v(1pt)
-    #text(size: 8.25pt, fill: body)[Flutter, Ionic, .NET, React Native, Three.js, Unity, Unreal Engine]
+    #text(size: 8.25pt, fill: body)[Flutter, Ionic, .NET, React Native, Three.js, Web Audio API, Unity, Unreal Engine]
   ]],
   [#block(breakable: false)[
     #set par(leading: 2.4pt)
@@ -94,7 +94,7 @@ Platform-focused engineer with more than 10 years of experience building full-st
     #set par(leading: 2.4pt)
     #text(size: 8.8pt, weight: "bold", fill: ink)[Data and Databases]
     #v(1pt)
-    #text(size: 8.25pt, fill: body)[Data Modeling, Normalization, ER Diagrams, Data Integrity, PostgreSQL, MySQL, MongoDB, DynamoDB, Cassandra, Redis, RabbitMQ, Kafka]
+    #text(size: 8.25pt, fill: body)[Data Modeling, Normalization, ER Diagrams, Data Integrity, PostgreSQL, MySQL, MongoDB, Neo4j, DynamoDB, Cassandra, Redis, RabbitMQ, Kafka]
   ]],
   [#block(breakable: false)[
     #set par(leading: 2.4pt)
@@ -112,7 +112,7 @@ Platform-focused engineer with more than 10 years of experience building full-st
     #set par(leading: 2.4pt)
     #text(size: 8.8pt, weight: "bold", fill: ink)[Project Management]
     #v(1pt)
-    #text(size: 8.25pt, fill: body)[Agile, Scrum, Cross-Functional Collaboration, Mentoring]
+    #text(size: 8.25pt, fill: body)[Agile, Scrum, People Management, Project Planning, Delivery Management, Executive Reporting, Performance Metrics, Stakeholder Management, Cross-Functional Collaboration, Mentoring]
   ]],
 )
 #v(16pt)
@@ -146,40 +146,40 @@ Platform-focused engineer with more than 10 years of experience building full-st
   [#grid(columns: (1fr, auto), gutter: 8pt, align: top,
     [#text(size: 12pt, weight: "bold", fill: ink)[Senior Software Engineer]
      #v(2pt)
-     #text(size: 8.8pt, weight: "bold", fill: accent)[BAAS Software | Remote]],
+     #text(size: 8.8pt, weight: "bold", fill: accent)[BAAS Software | Dallas, TX]],
     [#text(size: 8.5pt, fill: muted)[June 2022 - Present]],
   )],
 )
 #v(4pt)
 #pad(left: 13pt)[
-#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Led a team of 8-12 developers and managed software projects from client requirements and planning through architecture, development, deployment, and monitoring.]]
+#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Lead 8-12 developers across concurrent projects, own delivery from discovery through production, and report progress, risks, and system performance to executives.]]
 #v(4pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Led products from concept and client discovery through architecture, full-stack implementation, launch, monitoring, and ongoing support.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Lead and mentor 8-12 developers, set priorities, and report delivery and system performance to executives.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Built customer-facing web and mobile applications, APIs, automation systems, and internal platforms across cloud and containerized environments.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Deliver web and mobile apps, APIs, automation, and internal platforms from discovery through production.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Created GitHub Actions release pipelines for AWS, Cloudflare, Docker, web, and mobile targets; reduced release time by 40% while helping maintain 99.9% uptime.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Built GitHub Actions pipelines for AWS, Cloudflare, Docker, web, and mobile; cut release time by 40% while helping maintain 99.9% uptime.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Established production monitoring, alerting, and incident workflows with Prometheus, Grafana, and Kibana, carrying corrective work through deployment.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Established monitoring, alerting, and incident workflows with Prometheus, Grafana, and Kibana.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Strengthened platform security with least-privilege AWS IAM policies, access-risk remediation, and OAuth 2.0, SSO, 2FA, and secure session flows.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Strengthened AWS IAM access controls and built OAuth 2.0, SSO, 2FA, and secure session flows.]]],
 )
 #v(4pt)
-#block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[Technical leadership  |  Full-stack architecture  |  AWS  |  Docker  |  CI/CD  |  Observability]]
+#block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[People leadership  |  Project delivery  |  Executive reporting  |  AWS  |  CI/CD  |  Observability]]
 ]
 ]
 #v(10pt)
@@ -189,35 +189,35 @@ Platform-focused engineer with more than 10 years of experience building full-st
   [#grid(columns: (1fr, auto), gutter: 8pt, align: top,
     [#text(size: 12pt, weight: "bold", fill: ink)[Software Engineer III]
      #v(2pt)
-     #text(size: 8.8pt, weight: "bold", fill: accent)[USAA | Remote]],
+     #text(size: 8.8pt, weight: "bold", fill: accent)[USAA | Plano, TX]],
     [#text(size: 8.5pt, fill: muted)[June 2020 - July 2022]],
   )],
 )
 #v(4pt)
 #pad(left: 13pt)[
-#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Strengthened enterprise reliability, delivery automation, quality engineering, and incident response.]]
+#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Improved enterprise reliability and delivery automation while leading quality initiatives and mentoring engineers.]]
 #v(4pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Automated deployment and development workflows to improve release consistency, service stability, and recovery from failed changes.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Automated deployment workflows to improve release consistency, service stability, and recovery.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Implemented real-time monitoring and alerting, supported production incidents, and turned post-incident findings into reliability improvements.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Built monitoring and alerts, supported incidents, and implemented post-incident fixes.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Advanced automated integration, regression, and performance testing across teams as Vice President of the Quality Engineering Society.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[As Vice President of the Quality Engineering Society, advanced integration, regression, and performance testing.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Mentored engineers in site reliability, troubleshooting, and quality practices while contributing to resilient service designs.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Mentored engineers in reliability, troubleshooting, and quality practices.]]],
 )
 #v(4pt)
-#block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[Site reliability  |  CI/CD  |  Monitoring and alerting  |  Automated testing  |  Incident response  |  Mentorship]]
+#block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[Cross-team leadership  |  Site reliability  |  CI/CD  |  Monitoring  |  Test automation  |  Incident response]]
 ]
 ]
 #v(10pt)
@@ -227,13 +227,13 @@ Platform-focused engineer with more than 10 years of experience building full-st
   [#grid(columns: (1fr, auto), gutter: 8pt, align: top,
     [#text(size: 12pt, weight: "bold", fill: ink)[Software Engineer]
      #v(2pt)
-     #text(size: 8.8pt, weight: "bold", fill: accent)[Web Plant Media | Remote]],
+     #text(size: 8.8pt, weight: "bold", fill: accent)[Web Plant Media | Lubbock, TX]],
     [#text(size: 8.5pt, fill: muted)[July 2018 - May 2020]],
   )],
 )
 #v(4pt)
 #pad(left: 13pt)[
-#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Built custom WordPress and React experiences while modernizing client platforms, cloud infrastructure, and delivery practices.]]
+#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Led client-facing UI/UX delivery and built custom WordPress and React experiences while modernizing cloud infrastructure and release practices.]]
 #v(4pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
@@ -269,13 +269,13 @@ Platform-focused engineer with more than 10 years of experience building full-st
   [#grid(columns: (1fr, auto), gutter: 8pt, align: top,
     [#text(size: 12pt, weight: "bold", fill: ink)[Software Engineer]
      #v(2pt)
-     #text(size: 8.8pt, weight: "bold", fill: accent)[Caprock Custom Apps]],
+     #text(size: 8.8pt, weight: "bold", fill: accent)[Caprock Custom Apps | Lubbock, TX]],
     [#text(size: 8.5pt, fill: muted)[February 2017 - July 2018]],
   )],
 )
 #v(4pt)
 #pad(left: 13pt)[
-#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Delivered custom web and mobile products from discovery and architecture through app-store release and support.]]
+#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Managed client product delivery from discovery and architecture through web and mobile development, app-store release, and support.]]
 #v(4pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
@@ -313,7 +313,7 @@ Platform-focused engineer with more than 10 years of experience building full-st
 )
 #v(4pt)
 #pad(left: 13pt)[
-#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Resolved complex technology issues, led support operations, and created knowledge resources for a large university community.]]
+#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Supervised daily support operations, coordinated technical projects and escalations, and created knowledge resources for a large university community.]]
 #v(4pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],

@@ -1,7 +1,7 @@
 #set document(
   title: "Thomas Miller III - Cover letter",
   author: ("Thomas Miller III",),
-  description: "Platform-focused engineer with more than 10 years of experience building full-stack products and the systems that keep them reliable: cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, incident response, and technical leadership.",
+  description: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Lead and mentor developers, manage concurrent projects from discovery through production, and report delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response.",
 )
 #set page(
   paper: "us-letter",
@@ -25,7 +25,7 @@
 #grid(columns: (0.85fr, 1.55fr), column-gutter: 16pt, align: top,
   [#text(size: 17pt, weight: "bold", fill: ink)[Thomas Miller III]],
   [#align(right)[#text(size: 8.2pt, fill: body)[
-    #link("mailto:mail@thomasmiller.cv")[mail\@thomasmiller.cv]  |  #link("tel:+12143991411")[214-399-1411] \
+    #link("mailto:mail@thomasmiller.cv")[mail\@thomasmiller.cv]  |  #link("tel:+19727959884")[972-795-9884] \
     #link("https://thomasmiller.cv")[thomasmiller.cv]  |  #link("https://github.com/WTMx3")[github.com/WTMx3]  |  #link("https://www.linkedin.com/in/wtmx3")[linkedin.com/in/wtmx3]
   ]]],
 )
@@ -34,11 +34,13 @@
 #v(58pt)
 #text(size: 14.5pt, weight: "bold", fill: ink)[Dear Hiring Team,]
 #v(19pt)
-#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); I am a software engineer with more than 10 years of experience building full-stack products and reliable platforms. I am seeking a role where I can combine hands-on development with technical leadership and help a team deliver measurable results.]
+#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); I am a software engineer with more than 10 years of experience building full-stack products and reliable platforms. I am seeking a role where I can combine hands-on development, team leadership, and project management to deliver measurable results.]
 #v(19pt)
-#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); In my current position, I guide products from client discovery and architecture through implementation, deployment, monitoring, and support. My work spans web and mobile applications, cloud infrastructure, DevOps, reliability, and security. I work directly with clients and stakeholders to turn their requirements into practical solutions.]
+#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); In my current position, I lead and mentor a team of 8-12 developers across multiple projects. I set delivery priorities, coordinate work from client discovery through production, and report progress, risks, and operational performance to executive leaders.]
 #v(19pt)
-#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); I would welcome the opportunity to discuss how this experience could support your products, engineering team, and customers. Thank you for your consideration.]
+#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); My technical work spans web and mobile applications, APIs, cloud infrastructure, DevOps, reliability, and security. I work directly with clients and stakeholders to translate requirements into practical solutions and support those solutions after launch.]
+#v(19pt)
+#block(width: 100%)[#set text(size: 10.8pt); #set par(leading: 6.2pt); I would welcome the opportunity to discuss how this experience could support your engineering team and customers. Thank you for your consideration.]
 #v(23pt)
 #text(size: 10.5pt)[Sincerely,]
 #v(6pt)

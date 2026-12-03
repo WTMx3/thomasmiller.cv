@@ -92,7 +92,7 @@ Former USAA Software Engineer III with more than 10 years of experience designin
 #job(
   "Senior Software Engineer",
   "June 2022 - Present",
-  "BAAS Software | Remote",
+  "BAAS Software",
   (
     [Own configurable web, mobile, backend, and platform products from idea validation and requirements through architecture, implementation, testing, production release, monitoring, and continuous improvement.],
     [Translate ambiguous business needs into delivery roadmaps, business workflows, data models, APIs, system boundaries, and implementation plans while aligning engineering, product, operations, and customers.],
@@ -109,7 +109,7 @@ Former USAA Software Engineer III with more than 10 years of experience designin
 #job(
   "Software Engineer III",
   "June 2020 - July 2022",
-  "USAA | Remote",
+  "USAA",
   (
     [Strengthened enterprise software delivery, reliability, quality engineering, and operational readiness for systems serving USAA members and internal teams.],
     [Automated deployment pipelines and repeatable development workflows, improving release consistency, service stability, and recovery from change-related failures.],
@@ -123,7 +123,7 @@ Former USAA Software Engineer III with more than 10 years of experience designin
 #job(
   "Software Engineer",
   "July 2018 - May 2020",
-  "Web Plant Media | Remote",
+  "Web Plant Media",
   (
     [Built reusable React component libraries, configurable content systems, custom WordPress themes, APIs, and responsive application experiences.],
     [Translated business requirements and user workflows into maintainable technical solutions, coordinating design, development, client review, launch, and ongoing support.],

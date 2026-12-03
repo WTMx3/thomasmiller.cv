@@ -1,7 +1,7 @@
 #set document(
   title: "Thomas Miller III - Portfolio",
   author: ("Thomas Miller III",),
-  description: "Platform-focused engineer with more than 10 years of experience building full-stack products and the systems that keep them reliable: cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, incident response, and technical leadership.",
+  description: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Lead and mentor developers, manage concurrent projects from discovery through production, and report delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response.",
 )
 #set page(
   paper: "us-letter",
@@ -29,7 +29,7 @@
 #grid(columns: (0.85fr, 1.55fr), column-gutter: 16pt, align: top,
   [#text(size: 17pt, weight: "bold", fill: ink)[Thomas Miller III]],
   [#align(right)[#text(size: 8.2pt, fill: body)[
-    #link("mailto:mail@thomasmiller.cv")[mail\@thomasmiller.cv]  |  #link("tel:+12143991411")[214-399-1411] \
+    #link("mailto:mail@thomasmiller.cv")[mail\@thomasmiller.cv]  |  #link("tel:+19727959884")[972-795-9884] \
     #link("https://thomasmiller.cv")[thomasmiller.cv]  |  #link("https://github.com/WTMx3")[github.com/WTMx3]  |  #link("https://www.linkedin.com/in/wtmx3")[linkedin.com/in/wtmx3]
   ]]],
 )
@@ -47,7 +47,7 @@
 #text(size: 8.7pt, weight: "bold", fill: accent)[WHAT I BUILT]
 #block(width: 100%, above: 6pt)[
 #list(marker: "-", spacing: 6pt,
-  [Designed a registry-first add-on architecture with build-time linking and workspace-level enablement.],
+  [Led platform architecture and delivery planning for a registry-first add-on system with build-time linking and workspace-level enablement.],
   [Built event-driven automation infrastructure covering subscriptions, queued steps, waits, execution logs, and run histories.],
   [Developed workspace dashboards with configurable tabs, permission-aware editing, and add-on-provided widgets.],
   [Implemented platform capabilities for forms, structured data, APIs, sites, email, calendars, storage, reports, directories, and wikis.],
@@ -129,7 +129,7 @@
 #text(size: 8.7pt, weight: "bold", fill: accent)[WHAT I BUILT]
 #block(width: 100%, above: 6pt)[
 #list(marker: "-", spacing: 6pt,
-  [Designed a retrieval workflow that uses OpenAI structured output to turn natural-language home preferences into validated property filters, retrieves live inventory, and falls back gracefully when a model response or search fails.],
+  [Owned the architecture of a retrieval workflow that uses OpenAI structured output to turn natural-language home preferences into validated property filters, retrieves live inventory, and falls back gracefully when a model response or search fails.],
   [Built Go API endpoints for AI-assisted home finding, UUID-based result retrieval, and merged property-detail views across eXp Realty, Century 21, and enrichment sources.],
   [Persisted search summaries, generated filters, result sets, sources, and timestamps in PostgreSQL with JSONB for traceability and repeatable retrieval.],
   [Implemented Redis and in-memory caching, a PostgreSQL-backed property-detail cache, Typesense city lookup, listing normalization, enrichment, and image aggregation.],
@@ -221,7 +221,7 @@
 #text(size: 8.7pt, weight: "bold", fill: accent)[WHAT I BUILT]
 #block(width: 100%, above: 6pt)[
 #list(marker: "-", spacing: 6pt,
-  [Designed workspace-scoped access and a document access code flow for sharing individual documents with external readers.],
+  [Led the design of workspace-scoped access and a document access code flow for sharing individual documents with external readers.],
   [Built a passwordless sign-in flow using a six-digit email code for workspace access.],
   [Organized documents into a navigable tree so proposals, plans, and decisions retain their relationships.],
   [Developed an authoring experience with Markdown editing, preview, media selection, and document publishing states.],

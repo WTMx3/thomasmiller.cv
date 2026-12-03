@@ -12,15 +12,15 @@ profile:
       role: Senior Software Engineer
       tagline: Platform Engineering · DevOps · Site Reliability · Secure Systems
       email: mail@thomasmiller.cv
-      phone: 214-399-1411
-      phoneHref: "+12143991411"
+      phone: 972-795-9884
+      phoneHref: "+19727959884"
       website: https://thomasmiller.cv
       websiteLabel: thomasmiller.cv
       github: https://github.com/WTMx3
       linkedin: https://www.linkedin.com/in/wtmx3
       yearsExperience: 10+
       order: 1
-    content: "Platform-focused engineer with more than 10 years of experience building full-stack products and the systems that keep them reliable: cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, incident response, and technical leadership."
+    content: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Lead and mentor developers, manage concurrent projects from discovery through production, and report delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response."
 
 education:
   - slug: texas-tech-university
@@ -78,6 +78,7 @@ skills:
         - Django
         - Spring Boot
         - GraphQL
+        - WebSockets
         - Headless CMS
       order: 3
     content: Service and API development across JavaScript, Go, Python, Java, and headless architectures.
@@ -90,6 +91,7 @@ skills:
         - .NET
         - React Native
         - Three.js
+        - Web Audio API
         - Unity
         - Unreal Engine
       order: 4
@@ -187,6 +189,7 @@ skills:
         - PostgreSQL
         - MySQL
         - MongoDB
+        - Neo4j
         - DynamoDB
         - Cassandra
         - Redis
@@ -230,10 +233,16 @@ skills:
       items:
         - Agile
         - Scrum
+        - People Management
+        - Project Planning
+        - Delivery Management
+        - Executive Reporting
+        - Performance Metrics
+        - Stakeholder Management
         - Cross-Functional Collaboration
         - Mentoring
       order: 13
-    content: Iterative delivery, planning, collaboration, and engineering mentorship.
+    content: Team leadership, project delivery, executive reporting, stakeholder alignment, and engineering mentorship.
 
 experience:
   - slug: baas-software
@@ -242,39 +251,39 @@ experience:
       role: Senior Software Engineer
       startDate: June 2022
       endDate: Present
-      location: Remote
-      summary: Led a team of 8-12 developers and managed software projects from client requirements and planning through architecture, development, deployment, and monitoring.
-      skills: [Technical leadership, Full-stack architecture, AWS, Docker, CI/CD, Observability]
+      location: Dallas, TX
+      summary: Lead 8-12 developers across concurrent projects, own delivery from discovery through production, and report progress, risks, and system performance to executives.
+      skills: [People leadership, Project delivery, Executive reporting, AWS, CI/CD, Observability]
       order: 1
     content: |-
-      - Led products from concept and client discovery through architecture, full-stack implementation, launch, monitoring, and ongoing support.
-      - Built customer-facing web and mobile applications, APIs, automation systems, and internal platforms across cloud and containerized environments.
-      - Created GitHub Actions release pipelines for AWS, Cloudflare, Docker, web, and mobile targets; reduced release time by 40% while helping maintain 99.9% uptime.
-      - Established production monitoring, alerting, and incident workflows with Prometheus, Grafana, and Kibana, carrying corrective work through deployment.
-      - Strengthened platform security with least-privilege AWS IAM policies, access-risk remediation, and OAuth 2.0, SSO, 2FA, and secure session flows.
+      - Lead and mentor 8-12 developers, set priorities, and report delivery and system performance to executives.
+      - Deliver web and mobile apps, APIs, automation, and internal platforms from discovery through production.
+      - Built GitHub Actions pipelines for AWS, Cloudflare, Docker, web, and mobile; cut release time by 40% while helping maintain 99.9% uptime.
+      - Established monitoring, alerting, and incident workflows with Prometheus, Grafana, and Kibana.
+      - Strengthened AWS IAM access controls and built OAuth 2.0, SSO, 2FA, and secure session flows.
   - slug: usaa
     metadata:
       company: USAA
       role: Software Engineer III
       startDate: June 2020
       endDate: July 2022
-      location: Remote
-      summary: Strengthened enterprise reliability, delivery automation, quality engineering, and incident response.
-      skills: [Site reliability, CI/CD, Monitoring and alerting, Automated testing, Incident response, Mentorship]
+      location: Plano, TX
+      summary: Improved enterprise reliability and delivery automation while leading quality initiatives and mentoring engineers.
+      skills: [Cross-team leadership, Site reliability, CI/CD, Monitoring, Test automation, Incident response]
       order: 2
     content: |-
-      - Automated deployment and development workflows to improve release consistency, service stability, and recovery from failed changes.
-      - Implemented real-time monitoring and alerting, supported production incidents, and turned post-incident findings into reliability improvements.
-      - Advanced automated integration, regression, and performance testing across teams as Vice President of the Quality Engineering Society.
-      - Mentored engineers in site reliability, troubleshooting, and quality practices while contributing to resilient service designs.
+      - Automated deployment workflows to improve release consistency, service stability, and recovery.
+      - Built monitoring and alerts, supported incidents, and implemented post-incident fixes.
+      - As Vice President of the Quality Engineering Society, advanced integration, regression, and performance testing.
+      - Mentored engineers in reliability, troubleshooting, and quality practices.
   - slug: web-plant-media
     metadata:
       company: Web Plant Media
       role: Software Engineer
       startDate: July 2018
       endDate: May 2020
-      location: Remote
-      summary: Built custom WordPress and React experiences while modernizing client platforms, cloud infrastructure, and delivery practices.
+      location: Lubbock, TX
+      summary: Led client-facing UI/UX delivery and built custom WordPress and React experiences while modernizing cloud infrastructure and release practices.
       skills: [React, WordPress, AWS, UI/UX design, Accessibility, Monitoring and alerting]
       order: 3
     content: |-
@@ -288,7 +297,8 @@ experience:
       role: Software Engineer
       startDate: February 2017
       endDate: July 2018
-      summary: Delivered custom web and mobile products from discovery and architecture through app-store release and support.
+      location: Lubbock, TX
+      summary: Managed client product delivery from discovery and architecture through web and mobile development, app-store release, and support.
       skills: [Node.js, Express, API development, Mobile development, Application architecture, Client discovery]
       order: 4
     content: |-
@@ -302,7 +312,7 @@ experience:
       role: IT Support Technician / Supervisor
       startDate: November 2015
       endDate: August 2017
-      summary: Resolved complex technology issues, led support operations, and created knowledge resources for a large university community.
+      summary: Supervised daily support operations, coordinated technical projects and escalations, and created knowledge resources for a large university community.
       skills: [Technical support, Networking, Troubleshooting, Knowledge management, Team supervision]
       order: 5
     content: |-
@@ -319,4 +329,4 @@ leadership:
       startDate: March 2021
       endDate: July 2022
       order: 1
-    content: Elected to help advance quality engineering practices, testing frameworks, mentorship, and operational excellence.
+    content: Elected to help coordinate cross-team quality engineering initiatives, advance testing practices, and mentor engineers in reliability and operational excellence.
