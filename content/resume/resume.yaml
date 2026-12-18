@@ -20,7 +20,7 @@ profile:
       linkedin: https://www.linkedin.com/in/wtmx3
       yearsExperience: 10+
       order: 1
-    content: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Has been in the sole leadership role for multiple teams of developers for the last 4 years. Oversaw concurrent projects from discovery through production while reporting delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response."
+    content: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Served as the sole technical lead for multiple development teams over the past four years, overseeing projects from discovery through production and reporting progress, risks, and performance to executives. Hands-on expertise spans Keycloak administration and SPI development, identity and access management, cloud infrastructure, CI/CD, scalable architecture, and site reliability."
 
 education:
   - slug: texas-tech-university
@@ -45,6 +45,7 @@ skills:
         - JavaScript
         - TypeScript
         - Java
+        - Kotlin
         - Go
         - Python
         - C#
@@ -80,6 +81,7 @@ skills:
         - GraphQL
         - WebSockets
         - Headless CMS
+        - Kong API Gateway
       order: 3
     content: Service and API development across JavaScript, Go, Python, Java, and headless architectures.
   - slug: app-development
@@ -101,11 +103,15 @@ skills:
       category: Infrastructure
       items:
         - AWS
+        - Amazon EKS
+        - SSM Parameter Store
         - Docker
         - Docker Swarm
         - Kubernetes
         - Serverless
         - Terraform
+        - Terraform Modules and State
+        - Terraform Plan/Apply Workflows
         - Layer 4 and 7 Networking
         - HAProxy
         - NGINX
@@ -125,6 +131,15 @@ skills:
         - RBAC
         - PBAC
         - Keycloak
+        - OAuth 2.0
+        - OpenID Connect (OIDC)
+        - Authorization Code Flow
+        - PKCE
+        - SSO and MFA
+        - Step-Up Authentication
+        - Token and Session Lifetimes
+        - ROPC Migration
+        - Microsoft Entra ID
         - Okta
         - Active Directory
         - LDAP
@@ -148,6 +163,11 @@ skills:
         - CircleCI
         - Fleet
         - Helm
+        - Helmfile
+        - Kubernetes Operators and CRDs
+        - Gradle
+        - Multi-Stage Docker Builds
+        - Release Tagging
         - Prometheus
         - Grafana
         - ELK
@@ -176,6 +196,8 @@ skills:
         - End-to-End Testing
         - Performance Testing
         - Security Testing
+        - MockK
+        - Testcontainers
       order: 9
     content: Layered test strategies for product quality, performance, and security.
   - slug: databases
@@ -187,6 +209,7 @@ skills:
         - ER Diagrams
         - Data Integrity
         - PostgreSQL
+        - Amazon Aurora
         - MySQL
         - MongoDB
         - Neo4j
@@ -207,6 +230,7 @@ skills:
         - Test-Driven Development
         - Event-Driven Architecture
         - System Design
+        - Self-Service Platforms
       order: 11
     content: Architecture patterns for maintainable services and event-driven platforms.
   - slug: documentation
@@ -243,6 +267,27 @@ skills:
         - Mentoring
       order: 13
     content: Team leadership, project delivery, executive reporting, stakeholder alignment, and engineering mentorship.
+  - slug: identity-platforms
+    metadata:
+      category: Identity Platforms
+      items:
+        - Keycloak Administration
+        - Keycloak Internals
+        - Keycloak SPI Development
+        - Custom Plugins and Extensions
+        - Authenticators
+        - Event Listeners
+        - Password Policy Providers
+        - Realms and Client Configuration
+        - Authentication Flows
+        - Required Actions
+        - Password and Brute-Force Policies
+        - Security Events
+        - Keycloakify Themes
+        - CAPTCHA and HIBP Integrations
+        - Keycloak Terraform Provider
+      order: 0
+    content: Keycloak administration, platform operations, custom SPIs, React-based themes, and automated identity configuration.
 
 experience:
   - slug: baas-software
@@ -252,15 +297,16 @@ experience:
       startDate: June 2022
       endDate: Present
       location: Dallas, TX
-      summary: Lead 8-12 developers across concurrent projects, own delivery from discovery through production, and report progress, risks, and system performance to executives.
-      skills: [People leadership, Project delivery, Executive reporting, AWS, CI/CD, Observability]
+      summary: Lead 8-12 developers across product and authentication platform projects, manage delivery, and report progress, risks, and system performance to executives.
+      skills: [People leadership, Keycloak SPIs, Kotlin/Java, Keycloakify, Terraform, Kubernetes/Helm, AWS, CI/CD]
       order: 1
     content: |-
-      - Lead and mentor 8-12 developers, set priorities, and report delivery and system performance to executives.
-      - Deliver web and mobile apps, APIs, automation, and internal platforms from discovery through production.
-      - Built GitHub Actions pipelines for AWS, Cloudflare, Docker, web, and mobile; cut release time by 40% while helping maintain 99.9% uptime.
-      - Established monitoring, alerting, and incident workflows with Prometheus, Grafana, and Kibana.
-      - Strengthened AWS IAM access controls and built OAuth 2.0, SSO, 2FA, and secure session flows.
+      - Lead and mentor developers across web, mobile, API, and platform delivery; align priorities with clients and executives.
+      - Administer Keycloak realms, clients, flows, required actions, password policies, brute-force controls, and security events.
+      - Build Kotlin/Java SPIs, custom plugins, authenticators, event listeners, and password policy providers; integrate CAPTCHA and HIBP.
+      - Customize React/TypeScript themes with Keycloakify; integrate OAuth 2.0/OIDC, PKCE, MFA, step-up, Entra ID, Kong, and least-privilege access.
+      - Automate identity configuration with Terraform and the Keycloak provider; package Gradle JARs in Docker images and operate Kubernetes clusters with Helm on AWS.
+      - Built GitHub Actions pipelines for AWS, Cloudflare, web, and mobile that cut release time by 40%; supported 99.9% uptime with Prometheus, Grafana, Kibana, and MockK/Testcontainers testing.
   - slug: usaa
     metadata:
       company: USAA
@@ -268,14 +314,15 @@ experience:
       startDate: June 2020
       endDate: July 2022
       location: Plano, TX
-      summary: Improved enterprise reliability and delivery automation while leading quality initiatives and mentoring engineers.
-      skills: [Cross-team leadership, Site reliability, CI/CD, Monitoring, Test automation, Incident response]
+      summary: Worked on the IAM Security team across Keycloak, Active Directory, and SRE projects while leading quality initiatives and mentoring engineers.
+      skills: [IAM, Keycloak, Active Directory, OAuth 2.0/OIDC, Terraform, Kubernetes, SRE, Test automation]
       order: 2
     content: |-
-      - Automated deployment workflows to improve release consistency, service stability, and recovery.
-      - Built monitoring and alerts, supported incidents, and implemented post-incident fixes.
-      - As Vice President of the Quality Engineering Society, advanced integration, regression, and performance testing.
-      - Mentored engineers in reliability, troubleshooting, and quality practices.
+      - Administered and supported Keycloak authentication services, integrating applications with Active Directory and enterprise identity systems.
+      - Configured realms, clients, authentication flows, OAuth 2.0/OIDC, MFA, and token/session policies for application requirements.
+      - Automated platform deployments with Terraform and Kubernetes; supported upgrades, monitoring, incident response, and SRE improvements.
+      - Collaborated with application teams on authentication integrations and self-service platform capabilities.
+      - As Vice President of the Quality Engineering Society, advanced integration, regression, and performance testing and mentored engineers.
   - slug: web-plant-media
     metadata:
       company: Web Plant Media
