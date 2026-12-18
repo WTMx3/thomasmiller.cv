@@ -1,7 +1,7 @@
 #set document(
   title: "Thomas Miller III - Portfolio",
   author: ("Thomas Miller III",),
-  description: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Served as the sole technical lead for multiple development teams over the past four years, overseeing projects from discovery through production and reporting progress, risks, and performance to executives. Hands-on expertise spans Keycloak administration and SPI development, identity and access management, cloud infrastructure, CI/CD, scalable architecture, and site reliability.",
+  description: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Has been in the sole leadership role for multiple teams of developers for the last 4 years. Oversaw concurrent projects from discovery through production while reporting delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response.",
 )
 #set page(
   paper: "us-letter",

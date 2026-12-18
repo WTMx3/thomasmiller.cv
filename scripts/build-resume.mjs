@@ -216,21 +216,21 @@ lines.push(
   "#set list(spacing: 3pt)",
   '#text(size: 20pt, weight: "bold", fill: ink)[EXPERIENCE]',
   "#v(8pt)",
-  '#text(size: 8.2pt, weight: "bold", fill: accent)[RECENT ROLES / 01-02]',
+  '#text(size: 8.2pt, weight: "bold", fill: accent)[SELECTED ROLES / 01-03]',
   "#v(8pt)",
 );
 
 for (const [index, job] of experience.entries()) {
-  if (index === 2) {
+  if (index === 3) {
     lines.push(
       "#pagebreak()",
       '#text(size: 20pt, weight: "bold", fill: ink)[EXPERIENCE]',
       "#v(8pt)",
-      '#text(size: 8.2pt, weight: "bold", fill: accent)[EARLIER ROLES / 03-05]',
+      '#text(size: 8.2pt, weight: "bold", fill: accent)[EARLIER ROLES / 04-05]',
       "#v(8pt)",
     );
   }
-  if (index !== 0 && index !== 2) lines.push(index < 2 ? "#v(10pt)" : "#v(20pt)");
+  if (index !== 0 && index !== 3) lines.push(index < 3 ? "#v(10pt)" : "#v(32pt)");
   lines.push(
     "#block(breakable: false)[",
     "#grid(columns: (3pt, 1fr), column-gutter: 10pt, align: top,",

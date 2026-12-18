@@ -1,7 +1,7 @@
 #set document(
   title: "Thomas Miller III - Complete package",
   author: ("Thomas Miller III",),
-  description: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Served as the sole technical lead for multiple development teams over the past four years, overseeing projects from discovery through production and reporting progress, risks, and performance to executives. Hands-on expertise spans Keycloak administration and SPI development, identity and access management, cloud infrastructure, CI/CD, scalable architecture, and site reliability.",
+  description: "Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Has been in the sole leadership role for multiple teams of developers for the last 4 years. Oversaw concurrent projects from discovery through production while reporting delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response.",
 )
 #set page(
   paper: "us-letter",
@@ -57,7 +57,7 @@
 #rect(width: 100%, height: 1.5pt, fill: accent)
 #v(18pt)
 #section("Summary")
-Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Served as the sole technical lead for multiple development teams over the past four years, overseeing projects from discovery through production and reporting progress, risks, and performance to executives. Hands-on expertise spans Keycloak administration and SPI development, identity and access management, cloud infrastructure, CI/CD, scalable architecture, and site reliability.
+Software engineering leader with more than 10 years of experience delivering full-stack products and reliable platforms. Has been in the sole leadership role for multiple teams of developers for the last 4 years. Oversaw concurrent projects from discovery through production while reporting delivery progress, risks, and system performance to executive stakeholders. Hands-on expertise spans cloud infrastructure, CI/CD, observability, identity and access management, scalable architecture, and incident response.
 #section("Skills")
 #grid(columns: (1fr, 1fr), column-gutter: 26pt, row-gutter: 10pt,
   [#block(breakable: false)[
@@ -168,7 +168,7 @@ Software engineering leader with more than 10 years of experience delivering ful
 #set list(spacing: 3pt)
 #text(size: 20pt, weight: "bold", fill: ink)[EXPERIENCE]
 #v(8pt)
-#text(size: 8.2pt, weight: "bold", fill: accent)[RECENT ROLES / 01-02]
+#text(size: 8.2pt, weight: "bold", fill: accent)[SELECTED ROLES / 01-03]
 #v(8pt)
 #block(breakable: false)[
 #grid(columns: (3pt, 1fr), column-gutter: 10pt, align: top,
@@ -182,39 +182,39 @@ Software engineering leader with more than 10 years of experience delivering ful
 )
 #v(4pt)
 #pad(left: 13pt)[
-#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Lead 8-12 developers across product and authentication platform projects, manage delivery, and report progress, risks, and system performance to executives.]]
+#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Lead 8-12 developers across concurrent projects, own delivery from discovery through production, and report progress, risks, and system performance to executives.]]
 #v(4pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Lead and mentor developers across web, mobile, API, and platform delivery; align priorities with clients and executives.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Lead and mentor 8-12 developers, set priorities, and report delivery and system performance to executives.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Administer Keycloak realms, clients, flows, required actions, password policies, brute-force controls, and security events.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Deliver web and mobile apps, APIs, automation, and internal platforms from discovery through production.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Build Kotlin/Java SPIs, custom plugins, authenticators, event listeners, and password policy providers; integrate CAPTCHA and HIBP.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Built GitHub Actions pipelines for AWS, Cloudflare, Docker, web, and mobile; cut release time by 40% while helping maintain 99.9% uptime.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Customize React/TypeScript themes with Keycloakify; integrate OAuth 2.0/OIDC, PKCE, MFA, step-up, Entra ID, Kong, and least-privilege access.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Established monitoring, alerting, and incident workflows with Prometheus, Grafana, and Kibana.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Automate identity configuration with Terraform and the Keycloak provider; package Gradle JARs in Docker images and operate Kubernetes clusters with Helm on AWS.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Strengthened AWS IAM access controls and built OAuth 2.0, SSO, 2FA, and secure session flows.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Built GitHub Actions pipelines for AWS, Cloudflare, web, and mobile that cut release time by 40%; supported 99.9% uptime with Prometheus, Grafana, Kibana, and MockK/Testcontainers testing.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Administer Keycloak and build custom Java/Kotlin SPIs, plugins, and authentication integrations.]]],
 )
 #v(4pt)
-#block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[People leadership  |  Keycloak SPIs  |  Kotlin/Java  |  Keycloakify  |  Terraform  |  Kubernetes/Helm  |  AWS  |  CI/CD]]
+#block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[People leadership  |  Project delivery  |  Executive reporting  |  AWS  |  CI/CD  |  Observability]]
 ]
 ]
 #v(10pt)
@@ -230,41 +230,37 @@ Software engineering leader with more than 10 years of experience delivering ful
 )
 #v(4pt)
 #pad(left: 13pt)[
-#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Worked on the IAM Security team across Keycloak, Active Directory, and SRE projects while leading quality initiatives and mentoring engineers.]]
+#block(width: 100%)[#set par(leading: 2.6pt); #text(size: 9.1pt, fill: ink)[Improved enterprise reliability and delivery automation while leading quality initiatives and mentoring engineers.]]
 #v(4pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Administered and supported Keycloak authentication services, integrating applications with Active Directory and enterprise identity systems.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Automated deployment workflows to improve release consistency, service stability, and recovery.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Configured realms, clients, authentication flows, OAuth 2.0/OIDC, MFA, and token/session policies for application requirements.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Built monitoring and alerts, supported incidents, and implemented post-incident fixes.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Automated platform deployments with Terraform and Kubernetes; supported upgrades, monitoring, incident response, and SRE improvements.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[As Vice President of the Quality Engineering Society, advanced integration, regression, and performance testing.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Collaborated with application teams on authentication integrations and self-service platform capabilities.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Mentored engineers in reliability, troubleshooting, and quality practices.]]],
 )
 #v(1.5pt)
 #grid(columns: (8pt, 1fr), column-gutter: 6pt, align: top,
   [#text(size: 8.5pt, fill: accent)[-]],
-  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[As Vice President of the Quality Engineering Society, advanced integration, regression, and performance testing and mentored engineers.]]],
+  [#block[#set par(leading: 2.3pt); #text(size: 8.65pt, fill: body)[Worked on the IAM Security team on Keycloak administration, Active Directory integrations, and SRE projects.]]],
 )
 #v(4pt)
-#block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[IAM  |  Keycloak  |  Active Directory  |  OAuth 2.0/OIDC  |  Terraform  |  Kubernetes  |  SRE  |  Test automation]]
+#block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[Cross-team leadership  |  Site reliability  |  CI/CD  |  Monitoring  |  Test automation  |  Incident response]]
 ]
 ]
-#pagebreak()
-#text(size: 20pt, weight: "bold", fill: ink)[EXPERIENCE]
-#v(8pt)
-#text(size: 8.2pt, weight: "bold", fill: accent)[EARLIER ROLES / 03-05]
-#v(8pt)
+#v(10pt)
 #block(breakable: false)[
 #grid(columns: (3pt, 1fr), column-gutter: 10pt, align: top,
   [#rect(width: 3pt, height: 29pt, fill: accent)],
@@ -302,7 +298,11 @@ Software engineering leader with more than 10 years of experience delivering ful
 #block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[React  |  WordPress  |  AWS  |  UI/UX design  |  Accessibility  |  Monitoring and alerting]]
 ]
 ]
-#v(20pt)
+#pagebreak()
+#text(size: 20pt, weight: "bold", fill: ink)[EXPERIENCE]
+#v(8pt)
+#text(size: 8.2pt, weight: "bold", fill: accent)[EARLIER ROLES / 04-05]
+#v(8pt)
 #block(breakable: false)[
 #grid(columns: (3pt, 1fr), column-gutter: 10pt, align: top,
   [#rect(width: 3pt, height: 29pt, fill: accent)],
@@ -340,7 +340,7 @@ Software engineering leader with more than 10 years of experience delivering ful
 #block(width: 100%)[#set par(leading: 2.2pt); #text(size: 8pt, weight: "bold", fill: accent)[Skills & technologies] #text(size: 8pt, fill: body)[Node.js  |  Express  |  API development  |  Mobile development  |  Application architecture  |  Client discovery]]
 ]
 ]
-#v(20pt)
+#v(32pt)
 #block(breakable: false)[
 #grid(columns: (3pt, 1fr), column-gutter: 10pt, align: top,
   [#rect(width: 3pt, height: 29pt, fill: accent)],
